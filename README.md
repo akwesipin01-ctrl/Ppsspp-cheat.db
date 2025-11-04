@@ -1,0 +1,2 @@
+# Ppsspp-cheat.db
+Cheat
